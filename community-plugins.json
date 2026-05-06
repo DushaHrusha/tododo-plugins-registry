@@ -1,0 +1,16 @@
+[
+  {
+    "id": "statuses",
+    "name": "Custom Statuses",
+    "description": "Adds custom status columns to tasks through a compact dropdown. Required by Kanban and other workflow plugins.",
+    "author": "TaskFlow",
+    "repo": "DushaHrusha/status-plugin"
+  },
+  {
+    "id": "kanban-board",
+    "name": "Kanban Board",
+    "description": "Kanban board view for tasks with drag & drop and per-column sorting.",
+    "author": "TaskFlow",
+    "repo": "DushaHrusha/kanban-plugin"
+  }
+]
